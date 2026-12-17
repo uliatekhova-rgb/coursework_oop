@@ -1,4 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
+
+set(CMAKE_OSX_ARCHITECTURES "x86_64" CACHE STRING "Qt 5.14.2 is x86_64-only" FORCE)
 project(phonebook LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
